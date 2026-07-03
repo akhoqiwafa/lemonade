@@ -1,0 +1,6 @@
+tensorflow>=2.10
+tensorflow-datasets
+matplotlib
+numpy
+scikit-learn
+pillow
